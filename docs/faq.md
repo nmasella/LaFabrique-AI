@@ -59,4 +59,4 @@ Read `test.log` with `fabrique task why <id>` or `fabrique logs <id>`, fix the c
 
 ## How do I report a bug?
 
-Open an issue on [nmasella/homebrew-lafabrique](https://github.com/nmasella/homebrew-lafabrique/issues) with `fabrique version`, `fabrique doctor` output, and the command you ran. Never paste API keys or secrets.
+Open an issue on [nmasella/LaFabrique-AI](https://github.com/nmasella/LaFabrique-AI/issues) with `fabrique version`, `fabrique doctor` output, and the command you ran. Never paste API keys or secrets.
