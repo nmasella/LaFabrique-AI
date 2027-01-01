@@ -59,13 +59,13 @@ A task moves through `backlog → todo → triage → execute → review → sec
 
 | Guide | Content |
 |---|---|
-| [Skills](docs/skills.md) | Operator skill, security-audit snapshot, run skills, verification skill |
 | [Getting started](docs/getting-started.md) | Prerequisites, first run, daily loop, reading `status` |
 | [Configuration](docs/configuration.md) | `.fabrique/config.yaml`, harnesses, profiles, secrets, stages |
 | [Stages and human gates](docs/stages-and-gates.md) | Lifecycle, review/security/test decisions, work sessions, dependencies |
 | [Command reference](docs/commands.md) | All CLI commands and subcommands |
 | [Audit and test probes](docs/audit-and-probes.md) | `fabrique audit` and `fabrique test prove` |
 | [Verification loop](docs/verification-loop.md) | Optional read-only goal verification (`test.verify_loop`) |
+| [Skills](docs/skills.md) | Operator skill, security-audit snapshot, run skills, verification skill |
 | [FAQ and troubleshooting](docs/faq.md) | Common errors and what to do |
 
 ## State and privacy
