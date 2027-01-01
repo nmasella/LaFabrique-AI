@@ -1,4 +1,4 @@
-# LaFabrique
+# LaFabrique AI
 
 > [!WARNING]
 > **ALPHA SOFTWARE — NOT FOR PRODUCTION USE.** LaFabrique is in alpha. Do **not** use it in production, and do **not** rely on it for critical workflows.
@@ -11,7 +11,7 @@ This repository publishes **only compiled binaries**, the **Homebrew formula** t
 ## Install with Homebrew (macOS / Linux)
 
 ```sh
-brew tap nmasella/lafabrique
+brew tap nmasella/lafabrique https://github.com/nmasella/LaFabrique-AI.git
 brew trust nmasella/lafabrique   # required by Homebrew 7 for third-party taps
 brew install nmasella/lafabrique/fabrique
 fabrique version
@@ -42,10 +42,24 @@ fabrique task why <TASK_ID>     # why a specific task is waiting
 
 A task moves through `backlog → todo → triage → execute → review → security → test → merge → ship → done`. Review, security, test, merge and ship have explicit human gates; `fabrique status` tells you which command to run next.
 
+## Skills: teach your harness and extend every stage
+
+**Skills are central to how LaFabrique works.** The factory ships with an **operator skill** that teaches your AI harness to drive the CLI, a pinned **security-audit skill** for the diff-review gate, and supports **run skills** and a **verification skill** declared in your project config.
+
+| Skill | What it does | Quick command |
+|---|---|---|
+| **Operator skill** (`@lafabrique/skill`, Apache-2.0) | Playbook for your harness: never writes `.fabrique/`, never bypasses a human gate, never prints secrets | `fabrique skill install fabrique --global` |
+| **Security-audit skill** (pinned snapshot) | Read-only diff review with private findings for the `security` gate | `fabrique skill install security-audit` |
+| **Run skills** (`skills:` in config) | `SKILL.md` + `skill.yaml` + `before_agent`/`after_agent` scripts with sha256 pins, allowlists and redaction | `fabrique skill list` |
+| **Verification skill** (`test.verify_loop`) | Independent read-only check that the task actually met its goal (`verify.md`) | `fabrique test verify <id>` |
+
+**Full guide: [Skills](docs/skills.md).**
+
 ## Documentation
 
 | Guide | Content |
 |---|---|
+| [Skills](docs/skills.md) | Operator skill, security-audit snapshot, run skills, verification skill |
 | [Getting started](docs/getting-started.md) | Prerequisites, first run, daily loop, reading `status` |
 | [Configuration](docs/configuration.md) | `.fabrique/config.yaml`, harnesses, profiles, secrets, stages |
 | [Stages and human gates](docs/stages-and-gates.md) | Lifecycle, review/security/test decisions, work sessions, dependencies |
@@ -60,4 +74,4 @@ Only `.fabrique/config.yaml` belongs in Git. All other state — tasks, runs, se
 
 ## Feedback
 
-Found a bug or want to request a feature? Open an issue on [nmasella/homebrew-lafabrique](https://github.com/nmasella/homebrew-lafabrique/issues). Include the output of `fabrique version` and `fabrique doctor`, plus the command you ran (never paste secrets or API keys).
+Found a bug or want to request a feature? Open an issue on [nmasella/LaFabrique-AI](https://github.com/nmasella/LaFabrique-AI/issues). Include the output of `fabrique version` and `fabrique doctor`, plus the command you ran (never paste secrets or API keys).

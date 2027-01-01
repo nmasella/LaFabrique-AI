@@ -10,7 +10,7 @@
 ## Install
 
 ```sh
-brew tap nmasella/lafabrique
+brew tap nmasella/lafabrique https://github.com/nmasella/LaFabrique-AI.git
 brew trust nmasella/lafabrique   # required by Homebrew 7 for third-party taps
 brew install nmasella/lafabrique/fabrique
 fabrique version
@@ -30,6 +30,8 @@ fabrique doctor
 For guided setup, use `fabrique init --wizard` (TUI) or `fabrique init --wizard --text` (CLI transcript). To edit an existing configuration later, run `fabrique config wizard` (or `--text`).
 
 Before running any task, configure at least one harness and the profiles used by `triage` and `execute` in `.fabrique/config.yaml` — see [configuration](configuration.md).
+
+**Recommended:** install the operator skill so your AI harness knows how to drive the factory from the CLI (`fabrique skill install fabrique --global`), and install the pinned security-audit snapshot (`fabrique skill install security-audit`). See [Skills](skills.md) for all four skill types.
 
 ## Your first task and the daily loop
 

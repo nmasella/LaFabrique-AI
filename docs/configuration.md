@@ -76,7 +76,7 @@ Key sections:
 | `review` | `auto`, `max_rework_rounds` (default 3) |
 | `security` | `reviewer_profile` (read-only harness) |
 | `test` | `command`, `timeout`, `cwd`, `env`, `secrets`, `probes`, `verify_loop` |
-| `skills` | Named `SKILL.md` files injected into harness prompts (run skills and verification skill) |
+| `skills` | Named `SKILL.md` files injected into harness prompts (run skills and verification skill) — see [skills](skills.md) |
 | `audit` | `answers`, `expects` — see [audit](audit-and-probes.md) |
 | `ship.environments` / `environments` | Deploy environments for `fabrique ship` |
 

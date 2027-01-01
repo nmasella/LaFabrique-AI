@@ -28,7 +28,7 @@ test:
     timeout: 15m
 ```
 
-The verification skill receives the original task text, the redacted `test.command` output, the touched files and the previous verdict (on rework). It must reply with `verify.md` and YAML front matter:
+See [Skills](skills.md#4-verification-skill) for the full skill model. The verification skill receives the original task text, the redacted `test.command` output, the touched files and the previous verdict (on rework). It must reply with `verify.md` and YAML front matter:
 
 ```md
 ---

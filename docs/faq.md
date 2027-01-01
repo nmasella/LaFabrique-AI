@@ -9,7 +9,7 @@ LaFabrique is under active development. Until 1.0, configuration, state layout, 
 First-time install (Homebrew 7 requires trusting a third-party tap once):
 
 ```sh
-brew tap nmasella/lafabrique
+brew tap nmasella/lafabrique https://github.com/nmasella/LaFabrique-AI.git
 brew trust nmasella/lafabrique
 brew install nmasella/lafabrique/fabrique
 ```

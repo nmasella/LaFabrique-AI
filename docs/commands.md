@@ -69,7 +69,12 @@ Run `fabrique help` or `fabrique <command> --help` in a terminal for the exact s
 | `fabrique session approve <S>` / `ok <S>` | Approve reviews / approve tests and request group merge |
 | `fabrique session show <S>` / `list` | Inspect sessions |
 | `fabrique session worktree <S> --open` | Open the carrier worktree |
-| `fabrique skill list` | List run skills and pin status |
+| `fabrique skill install fabrique [--global] [--yes]` | Install the operator skill (`@lafabrique/skill`) into detected harness directories |
+| `fabrique skill install security-audit` | Install the pinned security-audit snapshot |
+| `fabrique skill list` | List run skills, stages, scripts and pin status |
+| `fabrique skill validate [name]` | Check skill existence, strict `skill.yaml` and pin consistency |
+| `fabrique skill pin <name>` | Accept current files as the new sha256 pin |
+| `fabrique skill compact <name>` | Compact `SKILL.md` (`--force` to compact within budget) |
 | `fabrique audit` | Project readiness audit (exit 0) |
 | `fabrique audit --check` | Exit 1 unless the standard is met |
 | `fabrique audit --only-broken` / `--json` | Filter / structured output |
