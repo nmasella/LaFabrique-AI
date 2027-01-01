@@ -12,6 +12,7 @@ This repository publishes **only compiled binaries**, the **Homebrew formula** t
 
 ```sh
 brew tap nmasella/lafabrique
+brew trust nmasella/lafabrique   # required by Homebrew 7 for third-party taps
 brew install nmasella/lafabrique/fabrique
 fabrique version
 ```

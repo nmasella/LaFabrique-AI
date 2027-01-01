@@ -4,7 +4,17 @@
 
 LaFabrique is under active development. Until 1.0, configuration, state layout, commands and binary interfaces can change between releases without compatibility guarantees. Do not use it for production or critical work.
 
-## How do I update the binary?
+## How do I install or update the binary?
+
+First-time install (Homebrew 7 requires trusting a third-party tap once):
+
+```sh
+brew tap nmasella/lafabrique
+brew trust nmasella/lafabrique
+brew install nmasella/lafabrique/fabrique
+```
+
+Update to the latest published binary:
 
 ```sh
 brew upgrade nmasella/lafabrique/fabrique
